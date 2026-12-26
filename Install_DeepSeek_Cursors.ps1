@@ -15,7 +15,7 @@ $ErrorActionPreference = "Stop"
 
 if (-not $Theme -and -not $Size -and -not $NoPrompt) {
     Write-Host ""
-    Write-Host "=== DeepSeek Whale Cursors v1.0.0 安装向导 ===" -ForegroundColor Cyan
+    Write-Host "=== DeepSeek Whale Cursors v1.2.1 安装向导 ===" -ForegroundColor Cyan
 
     Write-Host "第一步：请选择配色主题：" -ForegroundColor Yellow
     Write-Host "  [1] 深海鲸蓝 Ocean（深海蓝金 + 白蕾丝女仆风，推荐）"
